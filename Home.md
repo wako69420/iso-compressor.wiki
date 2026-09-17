@@ -1,12 +1,12 @@
 # 📖 ISO Compressor Complete Wiki
 
-Welcome to the complete documentation for the ISO Compressor tool! Everything you need to know about installation, compression formats, and hardware setup is below.
+Welcome to my complete documentation for the ISO Compressor tool! Everything you need to know about installation, compression formats, and hardware setup is below.
 
 ---
 
 ## 📖 Information and Instructions
 
-Welcome to the **ISO Compressor** wiki! This tool was built to make compressing PS1, PS2, and PSP backups as effortless as possible.
+Welcome to the **ISO Compressor** wiki! I built this tool to make compressing PS1, PS2, and PSP backups as effortless as possible.
 
 ## 🖥️ Mac GUI App Instructions
 
@@ -26,7 +26,7 @@ The easiest way to use this tool on macOS is with the drag-and-drop GUI.
 
 ## ⌨️ Terminal TUI Instructions (Mac, Linux, Windows)
 
-If you prefer using the command line, or if you are on Windows or Linux, we have a fully interactive Terminal User Interface (TUI).
+If you prefer using the command line, or if you are on Windows or Linux, I built a fully interactive Terminal User Interface (TUI).
 
 ### Installation Commands
 
@@ -109,8 +109,8 @@ The undisputed standard format for PS1 games is `.bin` and `.cue`.
 *   **`.bin` files:** These contain the actual raw data (the game code and the raw music audio).
 *   **`.cue` file (Cue Sheet):** This is a tiny plain-text map. It tells the emulator exactly where the game data ends and where the music tracks begin so the soundtrack plays correctly.
 
-## How our tool merges them into a CHD
-Having 15 `.bin` files for a single game is a cluttered mess. Our tool fixes this using the `chdman` engine. 
+## How my tool merges them into a CHD
+Having 15 `.bin` files for a single game is a cluttered mess. My tool fixes this using the `chdman` engine. 
 
 When you want to compress a PS1 game, you simply **drag and drop ONLY the `.cue` file** into the tool. (Make sure all the `.bin` files remain in the exact same folder). 
 
