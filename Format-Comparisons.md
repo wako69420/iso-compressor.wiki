@@ -10,6 +10,12 @@ CHD is the absolute gold standard for CD and DVD-based game preservation. It use
 *   **LZMA / zlib:** Used to aggressively shrink standard game code and data.
 *   **FLAC:** Used to perfectly compress raw CD-Audio tracks (which is why it is flawless for PS1 games).
 
+### Expected Space Savings (CHD): ~40% to 50%
+On average, compressing a standard ISO or BIN/CUE folder into a CHD will cut your file size almost in half. The exact savings depend heavily on how the original developers built the game:
+*   **Dummy-Padded Games:** In the 90s, developers often stuffed blank "dummy data" onto PS1 and PS2 discs to push the actual game code to the outside edge of the physical CD (which spun faster, reducing load times). CHD completely obliterates these blank files. A 700MB `.bin` full of dummy data might shrink down to just **150MB**.
+*   **Audio-Heavy Games:** Games that are mostly CD-Audio (like *Wipeout* or *Tomb Raider*) shrink beautifully because the FLAC algorithm cuts audio sizes by 50% without losing a single drop of quality.
+*   **Video-Heavy Games:** Games packed with pre-rendered FMV cutscenes (like *Final Fantasy VII*) shrink the least (around 20%), because the video files on the disc were already heavily compressed by the original developers.
+
 Because CHD is so complex, a real PS1 or PS2 processor is not powerful enough to decompress it on the fly. However, modern PCs and phones can decompress it instantly, making it the perfect format for emulation.
 
 ## 2. CSO (Compressed ISO)
