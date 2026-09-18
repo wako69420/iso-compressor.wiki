@@ -32,17 +32,17 @@ If you prefer using the command line, or if you are on Windows or Linux, I built
 
 **macOS:**
 ```bash
-curl -sL https://raw.githubusercontent.com/wako69420/iso-compressor/master/CLI/install_mac.sh | bash
+curl -sL https://github.com/wako69420/iso-compressor/releases/latest/download/install_mac.sh | bash
 ```
 
 **Linux:**
 ```bash
-curl -sL https://raw.githubusercontent.com/wako69420/iso-compressor/master/CLI/install_linux.sh | bash
+curl -sL https://github.com/wako69420/iso-compressor/releases/latest/download/install_linux.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-irm https://raw.githubusercontent.com/wako69420/iso-compressor/master/CLI/install_win.ps1 | iex
+irm https://github.com/wako69420/iso-compressor/releases/latest/download/install_win.ps1 | iex
 ```
 
 ### Usage
@@ -175,7 +175,7 @@ Because the auto-updater relies on `sudo` (your Mac/Linux admin password) to mov
 
 **The Fix:** This has been permanently patched in v1.4.0+. To fix a broken installation, simply run the master installation command directly in your terminal one last time:
 ```bash
-curl -sL https://raw.githubusercontent.com/wako69420/iso-compressor/master/CLI/install_mac.sh | bash
+curl -sL https://github.com/wako69420/iso-compressor/releases/latest/download/install_mac.sh | bash
 ```
 
 
