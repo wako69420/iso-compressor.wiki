@@ -94,6 +94,10 @@ ZSO is the modern replacement for CSO when playing on real hardware. Instead of 
 
 ## The Magic of PS1 BIN & CUE Files
 
+### Batch Compression (New!)
+If you have a massive library of games, doing them one by one is tedious. 
+The new GUI and TUI apps feature **Batch Folder Compression**. Simply drag and drop an entire folder of `.iso`, `.cso`, or `.cue` files into the app. It will automatically group them, verify the formats, and compress all of them sequentially while you step away!
+
 If you are new to PS1 emulation, you might be wondering why your PS1 games download as a messy folder full of multiple `.bin` files and one tiny `.cue` file, instead of a single `.iso` file like PS2 or PSP games.
 
 Here is the breakdown of how PS1 formats actually work, and why CHD is the ultimate solution.
