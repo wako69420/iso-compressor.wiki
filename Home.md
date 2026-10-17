@@ -173,14 +173,6 @@ Unlike the PSP, the Vita does not use `.iso` files for its own games. Instead, n
 
 *(Note: If you are using Adrenaline on your Vita to play PSP or PS1 games, Adrenaline acts exactly like a real PSP. You absolutely CAN use CSO, ZSO, and CHD files inside Adrenaline!)*
 
-### Why did the Auto-Updater fail silently on Mac/Linux?
-If you used a very early version of the TUI, Option `[6] Auto-Update CLI Tool` may have printed "Success!" without actually updating the tool. 
-Because the auto-updater relies on `sudo` (your Mac/Linux admin password) to move the newly downloaded file into your system's global `/usr/local/bin` folder, running the installation script instantly through a piped stream (`curl | bash`) caused the OS to block the password prompt from showing up. 
-
-**The Fix:** This has been permanently patched in v1.4.0+. To fix a broken installation, simply run the master installation command directly in your terminal one last time:
-```bash
-curl -sL https://github.com/wako69420/iso-compressor/releases/latest/download/install_mac.sh | bash
-```
 
 
 ---
